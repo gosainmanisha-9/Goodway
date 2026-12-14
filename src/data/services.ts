@@ -1,0 +1,133 @@
+export type RideService = {
+  slug: string
+  title: string
+  shortDescription: string
+  description: string
+  icon: string
+  image: string
+  imageAlt: string
+  eyebrow: string
+  highlights: string[]
+  idealFor: string
+  vehicle: string
+}
+
+export const services: RideService[] = [
+  {
+    slug: 'bike-taxi',
+    title: 'Bike taxi',
+    shortDescription: 'Zip through the city and make every minute count.',
+    description: 'A quick, nimble ride for everyday city trips. Beat the rush, take the direct route and get on with your day.',
+    icon: '↗',
+    image: '/images/bike-taxi.jpg',
+    imageAlt: 'A motorcycle ready for a quick city journey.',
+    eyebrow: 'YOUR QUICK CITY RIDE',
+    highlights: ['Quick pickups for short trips', 'A practical solo ride', 'Fare details before you book'],
+    idealFor: 'Daily commutes, quick errands and getting across busy neighbourhoods.',
+    vehicle: 'Two-wheeler',
+  },
+  {
+    slug: 'auto-rickshaw',
+    title: 'Auto rickshaw',
+    shortDescription: 'A familiar city favourite, just a tap away.',
+    description: 'All the convenience of an auto, with simple booking from your phone. A comfortable choice for getting around town.',
+    icon: '◈',
+    image: '/images/auto-rickshaw.jpg',
+    imageAlt: 'A city ride moving through an urban street.',
+    eyebrow: 'A CITY CLASSIC',
+    highlights: ['Easy point-to-point booking', 'A handy option for short trips', 'Know your fare before you go'],
+    idealFor: 'Neighbourhood trips, quick stops and everyday city travel.',
+    vehicle: 'Auto rickshaw',
+  },
+  {
+    slug: 'city-cabs',
+    title: 'City cabs',
+    shortDescription: 'Room to relax, with a ride that’s all yours.',
+    description: 'A comfortable cab for city trips, whether you are heading to work, meeting friends or bringing a little extra along.',
+    icon: '▰',
+    image: '/images/city-cab.jpg',
+    imageAlt: 'A comfortable car ride through the city.',
+    eyebrow: 'YOUR RIDE, YOUR ROUTE',
+    highlights: ['Comfortable point-to-point trips', 'Space for your people and bags', 'Trip details up front'],
+    idealFor: 'Work commutes, family outings and comfortable door-to-door travel.',
+    vehicle: 'Air-conditioned cab',
+  },
+  {
+    slug: 'airport-transfers',
+    title: 'Airport transfers',
+    shortDescription: 'A smoother start or finish to your journey.',
+    description: 'Plan a pickup or drop-off around your flight. Book your ride ahead and make airport travel one less thing to think about.',
+    icon: '✳',
+    image: '/images/airport-transfer.jpg',
+    imageAlt: 'An airplane flying above the clouds.',
+    eyebrow: 'A BETTER WAY TO THE AIRPORT',
+    highlights: ['Schedule around your travel plans', 'Comfortable ride with luggage space', 'Pickup and drop-off in one place'],
+    idealFor: 'Airport arrivals, departures and early-morning flights.',
+    vehicle: 'Cab options for your group',
+  },
+  {
+    slug: 'outstation',
+    title: 'Outstation',
+    shortDescription: 'Make the journey part of the destination.',
+    description: 'Take the scenic route, visit family or plan a weekend away. Find an intercity ride that gives your plans room to breathe.',
+    icon: '⌁',
+    image: '/images/outstation.jpg',
+    imageAlt: 'An open landscape along the way to somewhere new.',
+    eyebrow: 'GO A LITTLE FURTHER',
+    highlights: ['Plan one-way or return journeys', 'Choose a vehicle for your trip', 'Trip details before confirmation'],
+    idealFor: 'Weekend getaways, intercity travel and visits out of town.',
+    vehicle: 'Sedan and spacious cab options',
+  },
+  {
+    slug: 'hourly-rentals',
+    title: 'Hourly rentals',
+    shortDescription: 'Keep a car close for as long as your plans need.',
+    description: 'When your day has a few stops, book a car for a set time instead of arranging a new ride each time.',
+    icon: '◷',
+    image: '/images/hourly-rental.jpg',
+    imageAlt: 'A car ready for a full day of plans.',
+    eyebrow: 'YOUR DAY, ON YOUR SCHEDULE',
+    highlights: ['A car for multiple stops', 'Choose a time package', 'Plan local trips with ease'],
+    idealFor: 'Shopping days, meetings, sightseeing and errands around town.',
+    vehicle: 'Cab with a professional driver',
+  },
+  {
+    slug: 'carpool',
+    title: 'Carpool',
+    shortDescription: 'Share the ride. Make the commute go further.',
+    description: 'Connect with people heading the same way. Share your commute, split the journey and make better use of every seat.',
+    icon: '↗',
+    image: '/images/carpool.jpg',
+    imageAlt: 'People setting out together for the day.',
+    eyebrow: 'BETTER TOGETHER',
+    highlights: ['Find a ride along your route', 'Share everyday commutes', 'A more efficient way to travel'],
+    idealFor: 'Regular commutes and planned journeys with a similar route.',
+    vehicle: 'Shared car ride',
+  },
+  {
+    slug: 'business-travel',
+    title: 'Business travel',
+    shortDescription: 'A more considered way to move your team.',
+    description: 'Keep work travel organised with ride options for teams, meetings and everyday office commutes.',
+    icon: '▤',
+    image: '/images/business-travel.jpg',
+    imageAlt: 'A bright, welcoming space ready for a workday.',
+    eyebrow: 'FOR WORK THAT MOVES',
+    highlights: ['Ride options for teams', 'Support for business travel plans', 'A simpler way to manage commutes'],
+    idealFor: 'Team commutes, client visits and company travel programmes.',
+    vehicle: 'Flexible ride options',
+  },
+  {
+    slug: 'local-delivery',
+    title: 'Local delivery',
+    shortDescription: 'Send everyday essentials across town with care.',
+    description: 'Arrange a local pickup and delivery for the things that need to get across town, from documents to everyday essentials.',
+    icon: '↗',
+    image: '/images/city-cab.jpg',
+    imageAlt: 'A driver navigating through the city.',
+    eyebrow: 'SEND SOMETHING NEARBY',
+    highlights: ['Local pickup and drop-off details', 'A practical option for nearby deliveries', 'Review the delivery details before continuing'],
+    idealFor: 'Documents, small parcels and everyday items that need a local trip.',
+    vehicle: 'Local delivery partner',
+  },
+]
